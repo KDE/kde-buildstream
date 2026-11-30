@@ -27,7 +27,7 @@ sources:
   - '*beta*'
   - '*alpha*'
   - '*dev*'
-  ref: 5.5.4-0-g7e548e6eff172f38f97664afe7f7ce40db36c8d6
+  ref: 5.5.5-0-g4292f6890aa86ef64eba32090358f40f69dd6d28
 config:
   build-commands:
     (>):

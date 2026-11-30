@@ -39,4 +39,4 @@ sources:
 - kind: git_repo
   url: github:libvips/libvips
   track: 'v*'
-  ref: v8.19.0-rc2-0-g2801ef3d504f2ef42a5100adc20e8502e9777be1
+  ref: v8.19.0-rc4-0-geef6e64bb3d956be6c3757873fa3e0631b65cd3e

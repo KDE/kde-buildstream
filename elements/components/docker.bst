@@ -95,14 +95,14 @@ sources:
   exclude:
   - '*rc*'
   - '*beta*'
-  ref: v29.10.0-0-gfdd4b8e5da335e1d0d83d29af5045f57280cd694
+  ref: v29.10.1-0-gc48360f51c53d2029ab6721ad4d012f9e14df846
   directory: cli
 - kind: git_repo
   url: github:moby/moby.git
   track: 'docker-v*'
   exclude:
   - '*rc*'
-  ref: docker-v29.10.0-0-g06db1734267bf7770914b417bff6556d835bf8cc
+  ref: docker-v29.10.1-0-g54cd494d0b39abfc7a958fcc876f706271f8b909
   directory: moby
 - kind: git_repo
   url: github:krallin/tini.git

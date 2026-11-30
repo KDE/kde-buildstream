@@ -19,5 +19,5 @@ sources:
 - kind: git_repo
   url: github:kmscon/libtsm.git
   track: v*
-  ref: ef2365d0f9f1a370d721a82470d69c3646fe97f0
+  ref: 88f335f02f8706054e3ac073f9e8629b079338ab
   ref-format: sha1

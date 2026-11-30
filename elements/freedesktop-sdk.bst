@@ -7,7 +7,7 @@ sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
   track: release/26.08
-  ref: freedesktop-sdk-26.08.4-323-g783dba2ba10b80d33897f12ff617b65252d2930f
+  ref: freedesktop-sdk-26.08.4-393-g615ab47f6a1d49886dba48a0cc5e80c14242e285
 - kind: patch_queue
   path: patches/freedesktop-sdk
 

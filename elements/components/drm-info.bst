@@ -21,4 +21,4 @@ sources:
 - kind: git_repo
   url: fdo:emersion/drm_info.git
   track: 'v*'
-  ref: v2.10.0-0-g462458e0f292145b2a9d5a8b65c392eaeef7362d
+  ref: v2.11.0-0-gd783622f52c199d86bf239e37741e5c3e008e512
