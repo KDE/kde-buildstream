@@ -43,6 +43,5 @@ depends:
 - components/dmidecode.bst # inxi uses it to inspect the hardware configuration
 - components/libmtp.bst # MTP device access for kio-extras
 - components/editorconfig-core-c.bst # EditorConfig support for KTextEditor
-- components/libutempter.bst # Terminal session accounting for Konsole
 - components/libzip.bst # ZIP archive support
 - components/libvips.bst # appstream composer depends on it
