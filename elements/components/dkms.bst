@@ -9,7 +9,7 @@ description: yaml-cpp C++ YAML parser and emitter library
 sources:
 - kind: git_repo
   url: github:dkms-project/dkms.git
-  ref: v3.4.5-1-g83b7587da192b84d729ae0b1c613aa0039616fc2
+  ref: v3.4.5-10-g21dbe6a756a09f9d4e669d7c79d22a805b0493be
   track: main
 
 build-depends:

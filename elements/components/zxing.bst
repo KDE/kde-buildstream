@@ -36,7 +36,7 @@ sources:
   track: v*
   exclude:
   - '*rc*'
-  ref: v3.2.0-0-gf66b8ab4909e2ce33a1dc68add372e8d2ef99007
+  ref: v3.2.1-pod1-0-g86c0670f57efd1a28073a11da0929d6c6f8e3f8c
 - kind: git_module
   url: github:zint/zint.git
   path: zint

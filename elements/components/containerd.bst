@@ -45,4 +45,4 @@ sources:
   - '*rc*'
   - '*beta*'
   - '*alpha*'
-  ref: v2.4.2-0-gb7a25261e029d68978bbf290df0a62fc819b3c51
+  ref: v2.4.3-0-g4c315d1b6e22360ebab31214e9e4302f503988df

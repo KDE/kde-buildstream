@@ -40,7 +40,7 @@ sources:
 - kind: git_repo
   url: github:vmware/open-vm-tools
   track: 'stable-*'
-  ref: stable-13.1.0-0-g50cede15e10a21ab919f5ad2961ae0a1840a1911
+  ref: stable-13.1.10-0-gf2ab6bc022918fd952b5de86c3aa9dfd6c0efa19
 - kind: patch
   path: elements/components/patch/open-vm-tools-glibc-2.43.patch
 - kind: patch

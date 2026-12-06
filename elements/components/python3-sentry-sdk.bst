@@ -31,4 +31,4 @@ sources:
   exclude:
   - '*rc*'
   - '*beta*'
-  ref: 3.0.1b2-0-g0ab34328f66b2d5c2696a853936b53dd26539d13
+  ref: 3.1.0b3-0-ge3a4ae1785d12363f8a85f7b6f8c6fd53ede9cd8

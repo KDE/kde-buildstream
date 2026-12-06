@@ -16,7 +16,7 @@ sources:
   url: github:snowballstem/snowball.git
   track: v*
 
-  ref: v3.2.0-0-g6389c79f91cd67ed2de3ebdcf84ec8c2d2d23c11
+  ref: v3.2.1-0-gdfa0d1823b8dfed6ae4f16cdd04b523f281d245b
 config:
   build-commands:
   - make

@@ -11,7 +11,7 @@ description: yaml-cpp C++ YAML parser and emitter library
 sources:
 - kind: git_repo
   url: github:jbeder/yaml-cpp.git
-  ref: yaml-cpp-0.9.0-76-gf473f3bdfed25271ebd3d268caedc1b0b7f5ff50
+  ref: yaml-cpp-0.9.0-85-gea41c141deaf479761657fc0beb7802eeaec5847
   track: master
 
 build-depends:
