@@ -44,7 +44,7 @@ depends:
 - freedesktop-sdk.bst:components/plocate.bst # plocate: Fast file locating
 - freedesktop-sdk.bst:components/podman.bst
 - components/podman-compose.bst
-- components/python-atspi.bst # python-atspi: For selenium
+- freedesktop-sdk-extra.bst:components/python-atspi.bst # python-atspi: For selenium
 - freedesktop-sdk-extra.bst:components/qemu.bst
 - components/reuse.bst # reuse: optional make dependency for a bunch of KDE projects
 - freedesktop-sdk.bst:components/python3-pyyaml.bst # python-yaml: For kde-builder

@@ -14,7 +14,7 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/gtk3.bst
 - freedesktop-sdk.bst:components/networkmanager.bst
-- components/libnma.bst
+- freedesktop-sdk-extra.bst:components/libnma.bst
 
 sources:
 - kind: git_repo

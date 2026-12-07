@@ -18,7 +18,7 @@ depends:
 - freedesktop-sdk.bst:components/nss.bst
 - freedesktop-sdk.bst:components/openssl.bst
 - freedesktop-sdk-extra.bst:components/ppp.bst
-- components/libnma.bst
+- freedesktop-sdk-extra.bst:components/libnma.bst
 
 config:
   configure-commands:

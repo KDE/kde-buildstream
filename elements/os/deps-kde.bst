@@ -46,7 +46,7 @@ depends:
 - components/sshfs.bst # kdeconnect: browse phone storage
 - components/freerdp.bst # krdp
 - components/boost.bst
-- components/exiv2.bst
+- freedesktop-sdk-extra.bst:components/exiv2.bst
 - components/corrosion.bst
 - components/lmdb.bst # baloo
 - components/libaccounts-glib.bst
@@ -63,10 +63,10 @@ depends:
 - components/py-setproctitle.bst
 - components/qcoro.bst # konsole
 - components/libqalculate.bst # krunner
-- components/anthy.bst # plasma-keyboard
+- freedesktop-sdk-extra.bst:components/anthy.bst # plasma-keyboard
 - components/libchewing.bst # plasma-keyboard
-- components/libhangul.bst # plasma-keyboard
-- components/libpinyin.bst # plasma-keyboard
+- freedesktop-sdk-extra.bst:components/libhangul.bst # plasma-keyboard
+- freedesktop-sdk-extra.bst:components/libpinyin.bst # plasma-keyboard
 - qt.bst
 - components/xsettingsd.bst # needed by kwin for X11 apps to get the right theme, font, scale etc.
 - components/ddcutil.bst # requested by powerdevil

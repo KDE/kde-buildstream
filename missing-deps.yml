@@ -16,9 +16,6 @@ components/gammaray.bst:
 - KF6SyntaxHighlighting
 - Qt6QmlCompilerPlusPrivateTools
 - libdwarf
-components/libnma.bst:
-- gck-1
-- gcr-base-3
 components/libssh.bst:
 - NaCl
 components/libva-intel-driver.bst:
