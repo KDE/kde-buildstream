@@ -6,8 +6,8 @@ kind: junction
 sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk-extra.git
-  track: main
-  ref: freedesktop-sdk-extra-26.08.4-216-g2462a5e5ef8fd71cc313e971ed59648071dc3ae2
+  track: aleixpol/more-shared-elements
+  ref: freedesktop-sdk-extra-26.08.6-26-ge2dcc2a6b5eeff87e0556e1e49f5884c8ddaa821
 
 config:
   options:
