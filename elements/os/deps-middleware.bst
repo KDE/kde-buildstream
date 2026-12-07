@@ -15,7 +15,7 @@ depends:
 - freedesktop-sdk-extra.bst:components/nss-mdns.bst # nss-mdns: Needed for Avahi mDNS for local domain resolving etc.
 - components/networkmanager-strongswan.bst # networkmanager-strongswan: VPN support for NetworkManager
 - components/networkmanager-vpn-plugin-l2tp.bst # networkmanager-vpn-plugin-l2tp: VPN support for NetworkManager
-- components/networkmanager-vpn-plugin-openvpn.bst # networkmanager-vpn-plugin-openvpn: VPN support for NetworkManager
+- freedesktop-sdk-extra.bst:components/networkmanager-vpn-plugin-openvpn.bst # networkmanager-vpn-plugin-openvpn: VPN support for NetworkManager
 # - components/networkmanager-vpn-plugin-pptp.bst # networkmanager-vpn-plugin-pptp: VPN support for NetworkManager
 - components/networkmanager-vpn-plugin-vpnc.bst # networkmanager-vpn-plugin-vpnc: VPN support for NetworkManager
 - components/nfs-utils.bst # nfs-utils: Support harness for NFS mounting
@@ -39,9 +39,9 @@ depends:
 - freedesktop-sdk-extra.bst:components/samba.bst # samba: For sharing local folders via Samba
 - components/switcheroo-control.bst # switcheroo-control: kio, for launching apps on non-default GPU
 - components/unrar.bst # unrar: ark, for RAR decompression support
-- components/xdg-desktop-portal-gtk.bst # xdg-desktop-portal-gtk: GTK/Flatpak icon settings syncing
+- freedesktop-sdk-extra.bst:components/xdg-desktop-portal-gtk.bst # xdg-desktop-portal-gtk: GTK/Flatpak icon settings syncing
 - components/dmidecode.bst # inxi uses it to inspect the hardware configuration
-- components/libmtp.bst # MTP device access for kio-extras
-- components/editorconfig-core-c.bst # EditorConfig support for KTextEditor
-- components/libzip.bst # ZIP archive support
+- freedesktop-sdk-extra.bst:components/libmtp.bst # MTP device access for kio-extras
+- freedesktop-sdk-extra.bst:components/editorconfig-core-c.bst # EditorConfig support for KTextEditor
+- freedesktop-sdk-extra.bst:components/libzip.bst # ZIP archive support
 - components/libvips.bst # appstream composer depends on it

@@ -15,7 +15,7 @@ depends:
 - freedesktop-sdk.bst:components/libxml2.bst
 - freedesktop-sdk.bst:components/pygobject.bst
 - freedesktop-sdk.bst:components/vala.bst
-- components/libcheck.bst
+- freedesktop-sdk-extra.bst:components/libcheck.bst
 
 sources:
 - kind: git_repo

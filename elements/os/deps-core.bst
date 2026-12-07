@@ -61,7 +61,7 @@ depends:
 - freedesktop-sdk-extra.bst:components/zram-generator.bst # zram-generator: use compressed zram for swap
 - components/cups-browsed.bst # cups-browsed: Pre-2012 network printer auto-discovery
 - components/ipp-usb.bst # ipp-usb: Connect to post-2012 driverless printers over USB
-- components/system-config-printer.bst # system-config-printer: Local printer auto-discovery
+- freedesktop-sdk-extra.bst:components/system-config-printer.bst # system-config-printer: Local printer auto-discovery
 - components/fatresize.bst # fatresize: Resizing FAT filesystems; used by kpmcore
 - components/gutenprint.bst # gutenprint: FOSS drivers for lots of pre-2012 printers
 - components/inotify-tools.bst # inotify-tools: ; for kmscon-launch-gui waiting mechanism
@@ -100,4 +100,5 @@ depends:
       - components/nvidia-prime.bst # nvidia-prime: prime-run command; used in kio via Dolphin, Plasma, KRunner
       - freedesktop-sdk-extra.bst:components/nvidia-drivers-modules-maybe.bst # nvidia-open: Open kernel modules for NVIDIA GPUs
       - freedesktop-sdk-extra.bst:components/nvidia-drivers-libs-maybe.bst # nvidia-utils: NVIDIA userspace libraries and Vulkan support
+      - freedesktop-sdk-extra.bst:components/nvidia-container-toolkit.bst # NVIDIA CDI support for containers
       - freedesktop-sdk-extra.bst:components/intel-ucode-maybe.bst

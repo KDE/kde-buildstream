@@ -15,7 +15,7 @@ build-depends:
 - freedesktop-sdk.bst:components/pygobject.bst
 - freedesktop-sdk.bst:components/swig.bst
 - freedesktop-sdk.bst:components/systemd.bst
-- components/libcheck.bst
+- freedesktop-sdk-extra.bst:components/libcheck.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
