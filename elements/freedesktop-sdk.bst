@@ -3,23 +3,28 @@
 
 kind: junction
 
+(?):
+- arch == 'x86_64':
+    sources:
+      (>):
+      - kind: local
+        path: files/linux/kde-linux.config
+        directory: files/linux
+      - kind: element_overlay
+        element: elements/components/linux.bst
+        overlay: files/element-overlays/linux.yml
+
 sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
   track: release/26.08
   ref: freedesktop-sdk-26.08.6-21-gc6a50e42abb3b6dcd71768856a5af25abd733bd0
 - kind: local
-  path: files/linux/kde-linux.config
-  directory: files/linux
-- kind: local
   path: files/freedesktop-sdk/elements/components/_private/dos2unix.bst
   directory: elements/components/_private
 - kind: local
   path: files/freedesktop-sdk/files/shim/sbat.kde-linux.csv
   directory: files/shim
-- kind: element_overlay
-  element: elements/components/linux.bst
-  overlay: files/element-overlays/linux.yml
 - kind: element_overlay
   element: elements/components/_private/fwupd-efi.bst
   overlay: files/element-overlays/fwupd-efi.yml

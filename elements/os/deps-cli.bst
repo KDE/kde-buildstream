@@ -94,7 +94,6 @@ depends:
 - components/tldr.bst # tldr: mini-manpages
 - components/trash-cli.bst # trash-cli: safer way to remove files from the CLI
 - components/tree.bst
-- components/turbostat.bst # turbostat: Reports processor frequency and idle statistics
 - components/udftools.bst # udftools: Manipulating optical discs
 - components/yubikey-manager.bst # CLI tools for managing Yubikey hardware authenticators
 - components/xerces-c.bst # xerces-c: optional make dependency for syntax-highlighting
@@ -102,3 +101,9 @@ depends:
 - components/inxi.bst
 - components/psmisc.bst # openqa needs fuser
 - freedesktop-sdk-extra.bst:components/uv.bst # For kde-builder and pre-commit
+
+(?):
+- arch == 'x86_64':
+    depends:
+      (>):
+      - components/turbostat.bst # turbostat: Reports processor frequency and idle statistics
