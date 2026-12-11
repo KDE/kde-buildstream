@@ -59,6 +59,12 @@ depends:
 - qt/qttools.bst
 - qt/qtwebchannel.bst
 
+environment:
+  NINJAFLAGS: '-j%{max-jobs}'
+
+environment-nocache:
+- NINJAFLAGS
+
 variables:
   cmake-local: '-DQT_FEATURE_webengine_rust_build=OFF -DQT_FEATURE_webengine_system_icu=ON -DQT_FEATURE_webengine_proprietary_codecs=ON -DQT_FEATURE_webengine_kerberos=ON -DQT_FEATURE_webengine_webrtc_pipewire=ON
 
