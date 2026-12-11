@@ -57,6 +57,13 @@ depends:
 - qt/qtpositioning.bst
 - qt/qttools.bst
 - qt/qtwebchannel.bst
+
+environment:
+  NINJAFLAGS: '-j%{max-jobs}'
+
+environment-nocache:
+- NINJAFLAGS
+
 public:
   bst:
     split-rules:
