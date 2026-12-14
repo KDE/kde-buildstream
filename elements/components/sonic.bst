@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: Simple library to speed up or slow down speech
-
 kind: make
+
+description: Simple library to speed up or slow down speech
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst

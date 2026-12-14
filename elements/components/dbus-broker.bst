@@ -13,14 +13,6 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/systemd.bst
 
-sources:
-- kind: anitya
-  project-id: 271475
-  url: 'github:bus1/dbus-broker/releases/download/v{version}/dbus-broker-{version}.tar.xz'
-  ref:
-    version: '37'
-    sha256sum: f819a8db8795fa08c767612e3823fd594694a0990f2543ecf35d6a1a6bf2ab5b
-
 config:
   install-commands:
     (>):
@@ -33,3 +25,11 @@ public:
     overlap-whitelist:
     - "%{indep-libdir}/systemd/system/dbus.service"
     - "%{indep-libdir}/systemd/user/dbus.service"
+
+sources:
+- kind: anitya
+  project-id: 271475
+  url: 'github:bus1/dbus-broker/releases/download/v{version}/dbus-broker-{version}.tar.xz'
+  ref:
+    version: '37'
+    sha256sum: f819a8db8795fa08c767612e3823fd594694a0990f2543ecf35d6a1a6bf2ab5b

@@ -8,12 +8,12 @@ description: A Modern Concurrent Version Control System
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
-- components/apr.bst
-- components/apr-util.bst
 - freedesktop-sdk.bst:components/expat.bst
 - freedesktop-sdk.bst:components/lz4.bst
 - freedesktop-sdk.bst:components/sqlite.bst
 - freedesktop-sdk.bst:components/zlib.bst
+- components/apr-util.bst
+- components/apr.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

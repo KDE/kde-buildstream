@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: Full featured CLI system information tool
-
 kind: manual
+
+description: Full featured CLI system information tool
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
@@ -22,4 +22,3 @@ sources:
   ref:
     version: 3.3.41-1
     sha256sum: e08d92550a0f10890e722cc7db1e6d6cbde7e9fb47e61a8c6cec51f54a0b63d8
-

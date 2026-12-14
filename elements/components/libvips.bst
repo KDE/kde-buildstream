@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: A fast image processing library with low memory needs
-
 kind: meson
+
+description: A fast image processing library with low memory needs
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-meson.bst

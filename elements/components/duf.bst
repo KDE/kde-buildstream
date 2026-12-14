@@ -7,8 +7,8 @@ kind: manual
 description: Disk Usage/Free Utility
 
 build-depends:
-- freedesktop-sdk.bst:components/go.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
+- freedesktop-sdk.bst:components/go.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

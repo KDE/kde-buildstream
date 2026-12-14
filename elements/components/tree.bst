@@ -4,8 +4,7 @@
 
 kind: make
 
-description: A directory listing program displaying a depth indented list of 
-  files
+description: A directory listing program displaying a depth indented list of files
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
@@ -14,8 +13,7 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
 variables:
-  make-install: make PREFIX="%{install-root}%{prefix}" 
-    MANDIR="%{install-root}%{mandir}" install
+  make-install: make PREFIX="%{install-root}%{prefix}" MANDIR="%{install-root}%{mandir}" install
 
 sources:
 - kind: git_repo

@@ -12,9 +12,9 @@ build-depends:
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:bootstrap/readline.bst
-- freedesktop-sdk.bst:components/mpfr.bst
 - freedesktop-sdk.bst:components/icu.bst
 - freedesktop-sdk.bst:components/libxml2.bst
+- freedesktop-sdk.bst:components/mpfr.bst
 
 sources:
 - kind: git_repo

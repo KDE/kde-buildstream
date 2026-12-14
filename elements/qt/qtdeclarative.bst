@@ -3,19 +3,24 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:sdk.bst
+
 depends:
 - freedesktop-sdk.bst:components/libxkbcommon.bst
 - qt/qtbase.bst
 - qt/qtlanguageserver.bst
 - qt/qtshadertools.bst
-variables:
-  cmake-local: -DQT_TOOL_COMMAND_WRAPPER_PATH=env
+
 environment:
   INSTALL_ROOT: '%{install-root}'
   FLATPAK_DEST: '%{prefix}'
+
+variables:
+  cmake-local: -DQT_TOOL_COMMAND_WRAPPER_PATH=env
+
 public:
   bst:
     split-rules:
@@ -25,6 +30,7 @@ public:
         - '%{prefix}/bin/**'
         - '**/lib/plugins/qmltooling'
         - '**/lib/plugins/qmltooling/**'
+
 sources:
 - kind: anitya
   project-id: 7927

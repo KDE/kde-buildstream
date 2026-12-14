@@ -3,12 +3,13 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- freedesktop-sdk.bst:components/polkit-gobject.bst
+- freedesktop-sdk.bst:components/polkit.bst
 - freedesktop-sdk.bst:sdk.bst
 - qt/qtbase.bst
-- freedesktop-sdk.bst:components/polkit.bst
-- freedesktop-sdk.bst:components/polkit-gobject.bst
 
 variables:
   cmake-local: -DQT_MAJOR_VERSION=6 -DBUILD_TESTING=OFF

@@ -8,9 +8,9 @@ description: Interactive process viewer
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
+- freedesktop-sdk.bst:bootstrap/ncurses.bst
 - freedesktop-sdk.bst:components/libcap.bst
 - freedesktop-sdk.bst:components/libnl.bst
-- freedesktop-sdk.bst:bootstrap/ncurses.bst
 - components/lm-sensors.bst
 
 depends:

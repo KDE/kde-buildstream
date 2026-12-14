@@ -9,8 +9,7 @@ build-depends:
 - freedesktop-sdk.bst:sdk.bst
 
 variables:
-  cmake-local: -DBUILD_SHARED_LIBS=ON -DWITH_TOOLS=OFF 
-    -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+  cmake-local: -DBUILD_SHARED_LIBS=ON -DWITH_TOOLS=OFF -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 
 sources:
 - kind: git_repo

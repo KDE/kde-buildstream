@@ -7,9 +7,9 @@ description: Apache Portable Runtime Utility Library
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
-- components/apr.bst
 - freedesktop-sdk.bst:components/expat.bst
 - freedesktop-sdk.bst:components/sqlite.bst
+- components/apr.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

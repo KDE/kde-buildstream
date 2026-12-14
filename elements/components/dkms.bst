@@ -6,12 +6,6 @@ kind: manual
 
 description: yaml-cpp C++ YAML parser and emitter library
 
-sources:
-- kind: git_repo
-  url: github:dkms-project/dkms.git
-  ref: v3.5.1-5-ga02f791df481dd7e75adb5e96aed9516b51ac769
-  track: main
-
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
 
@@ -23,3 +17,9 @@ config:
   - ls
   install-commands:
   - make install DESTDIR="%{install-root}" SBIN=/usr/bin MODDIR=/usr/lib/modules
+
+sources:
+- kind: git_repo
+  url: github:dkms-project/dkms.git
+  ref: v3.5.1-5-ga02f791df481dd7e75adb5e96aed9516b51ac769
+  track: main

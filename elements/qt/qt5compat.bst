@@ -3,17 +3,21 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:sdk.bst
+
 depends:
 - freedesktop-sdk.bst:components/libxkbcommon.bst
 - qt/qtbase.bst
 - qt/qtdeclarative.bst
 - qt/qtshadertools.bst
+
 environment:
   INSTALL_ROOT: '%{install-root}'
   FLATPAK_DEST: '%{prefix}'
+
 public:
   bst:
     split-rules:
@@ -21,6 +25,7 @@ public:
         (>):
         - '%{prefix}/bin'
         - '%{prefix}/bin/**'
+
 sources:
 - kind: anitya
   project-id: 7927

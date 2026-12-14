@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 # Draft generated from Arch PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/psmisc/-/raw/main/PKGBUILD?ref_type=heads
-description: Miscellaneous procfs tools
-
 kind: autotools
+
+description: Miscellaneous procfs tools
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

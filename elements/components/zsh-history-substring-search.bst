@@ -14,8 +14,7 @@ variables:
 
 config:
   install-commands:
-  - install -Dm644 zsh-history-substring-search.zsh
-    "%{install-root}%{datadir}/zsh/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh"
+  - install -Dm644 zsh-history-substring-search.zsh "%{install-root}%{datadir}/zsh/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh"
 
 sources:
 - kind: git_repo

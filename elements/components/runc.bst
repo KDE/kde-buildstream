@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: CLI tool for managing OCI compliant containers
-
 kind: make
+
+description: CLI tool for managing OCI compliant containers
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst

@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:sdk.bst

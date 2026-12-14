@@ -11,8 +11,8 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/lcms.bst
 - freedesktop-sdk.bst:components/jpeg.bst
+- freedesktop-sdk.bst:components/lcms.bst
 - freedesktop-sdk.bst:components/zlib.bst
 
 config:

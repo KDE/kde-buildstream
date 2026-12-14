@@ -9,8 +9,8 @@ description: The Open Virtual Machine Tools (open-vm-tools) are the open source 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 - freedesktop-sdk.bst:components/python3.bst
-- components/re2.bst
 - components/libmspack.bst
+- components/re2.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

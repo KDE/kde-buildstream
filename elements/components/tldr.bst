@@ -10,8 +10,8 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/python3-hatchling.bst
+- freedesktop-sdk.bst:components/python3.bst
 
 sources:
 - kind: git_repo

@@ -5,13 +5,13 @@
 kind: manual
 
 build-depends:
+- freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
 - freedesktop-sdk.bst:components/gettext.bst
 - freedesktop-sdk.bst:components/which.bst
-- freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
 
 depends:
-- freedesktop-sdk.bst:components/pciutils.bst
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+- freedesktop-sdk.bst:components/pciutils.bst
 
 config:
   build-commands:

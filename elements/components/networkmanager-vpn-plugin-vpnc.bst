@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 # Inspired by ArchLinux's PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/networkmanager-vpnc/-/raw/main/PKGBUILD?ref_type=heads
-description: NetworkManager VPN plugin for VPNC
-
 kind: autotools
+
+description: NetworkManager VPN plugin for VPNC
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

@@ -3,9 +3,11 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:sdk.bst
+
 depends:
 - freedesktop-sdk.bst:components/at-spi2-core.bst
 - freedesktop-sdk.bst:components/brotli.bst
@@ -28,8 +30,12 @@ depends:
 - freedesktop-sdk.bst:components/mesa-headers.bst
 - freedesktop-sdk.bst:components/mtdev.bst
 - freedesktop-sdk.bst:components/openssl.bst
+- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/sqlite.bst
 - freedesktop-sdk.bst:components/systemd-libs.bst
+- freedesktop-sdk.bst:components/vulkan-headers.bst
+- freedesktop-sdk.bst:components/vulkan-icd-loader.bst
+- freedesktop-sdk.bst:components/wayland.bst
 - freedesktop-sdk.bst:components/wayland.bst
 - freedesktop-sdk.bst:components/xcb-util-cursor.bst
 - freedesktop-sdk.bst:components/xcb-util-image.bst
@@ -38,18 +44,12 @@ depends:
 - freedesktop-sdk.bst:components/xcb-util-wm.bst
 - freedesktop-sdk.bst:components/xcb-util.bst
 - freedesktop-sdk.bst:components/xorg-lib-x11.bst
+- freedesktop-sdk.bst:components/xorg-lib-x11.bst
 - freedesktop-sdk.bst:components/xorg-lib-xcb.bst
 - freedesktop-sdk.bst:components/xorg-lib-xrender.bst
-- freedesktop-sdk.bst:components/zstd.bst
-- freedesktop-sdk.bst:components/python3.bst
-- freedesktop-sdk.bst:components/vulkan-headers.bst
-- freedesktop-sdk.bst:components/vulkan-icd-loader.bst
-- freedesktop-sdk.bst:components/wayland.bst
-- freedesktop-sdk.bst:components/xorg-lib-x11.bst
 - freedesktop-sdk.bst:components/zlib.bst
-variables:
-  arch-cmake-local: ''
-  cmake-local: -DINSTALL_ARCHDATADIR=lib -DQT_CREATE_VERSIONED_HARD_LINK=OFF -DQT_DISABLE_RPATH=ON -DBUILD_WITH_PCH=FALSE -DQT_FEATURE_openssl_linked=ON -DQT_FEATURE_system_sqlite=ON %{arch-cmake-local}
+- freedesktop-sdk.bst:components/zstd.bst
+
 (?):
 - arch == 'x86_64':
     variables:
@@ -57,9 +57,15 @@ variables:
 - arch == 'aarch64':
     variables:
       arch-cmake-local: -DINSTALL_LIBDIR=/usr/lib/aarch64-linux-gnu
+
 environment:
   INSTALL_ROOT: '%{install-root}'
   FLATPAK_DEST: '%{prefix}'
+
+variables:
+  arch-cmake-local: ''
+  cmake-local: -DINSTALL_ARCHDATADIR=lib -DQT_CREATE_VERSIONED_HARD_LINK=OFF -DQT_DISABLE_RPATH=ON -DBUILD_WITH_PCH=FALSE -DQT_FEATURE_openssl_linked=ON -DQT_FEATURE_system_sqlite=ON %{arch-cmake-local}
+
 public:
   bst:
     split-rules:
@@ -67,6 +73,7 @@ public:
         (>):
         - '%{prefix}/bin'
         - '%{prefix}/bin/**'
+
 sources:
 - kind: anitya
   project-id: 7927

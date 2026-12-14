@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: EditorConfig core code written in C (for use by plugins supporting EditorConfig parsing)
-
 kind: cmake
+
+description: EditorConfig core code written in C (for use by plugins supporting EditorConfig parsing)
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst

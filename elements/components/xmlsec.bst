@@ -6,9 +6,6 @@ kind: autotools
 
 description: XML Security Library is a C library based on LibXML2
 
-environment:
-  enable_hardening: 'no'
-
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 
@@ -16,6 +13,9 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/libxml2.bst
 - freedesktop-sdk.bst:components/openssl.bst
+
+environment:
+  enable_hardening: 'no'
 
 sources:
 - kind: anitya

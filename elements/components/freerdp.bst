@@ -4,15 +4,6 @@
 
 kind: cmake
 
-sources:
-- kind: git_repo
-  url: github:freerdp/freerdp.git
-  track: '*.*.*'
-  exclude:
-  - '*rc*'
-  - '*beta*'
-  ref: 3.34.2-0-gf7bb5b712d625c4213db35ec2b3d2688cf971ff7
-
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 
@@ -55,3 +46,12 @@ variables:
     -DWITH_FUSE=OFF
     -DWITH_SAMPLE=OFF
     -DWITH_X11=OFF
+
+sources:
+- kind: git_repo
+  url: github:freerdp/freerdp.git
+  track: '*.*.*'
+  exclude:
+  - '*rc*'
+  - '*beta*'
+  ref: 3.34.2-0-gf7bb5b712d625c4213db35ec2b3d2688cf971ff7

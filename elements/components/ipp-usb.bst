@@ -4,8 +4,7 @@
 # Inspired by ArchLinux's PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/ipp-usb/-/raw/main/PKGBUILD?ref_type=heads
 kind: make
 
-description: allows using the IPP protocol, normally designed for network 
-  printers, to be used with USB printers as well
+description: allows using the IPP protocol, normally designed for network printers, to be used with USB printers as well
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst

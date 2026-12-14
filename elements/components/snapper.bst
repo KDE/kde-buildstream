@@ -7,11 +7,11 @@ description: Tool for managing filesystem snapshots
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
-- freedesktop-sdk.bst:components/pkg-config.bst
+- freedesktop-sdk.bst:components/docbook-xsl.bst
 - freedesktop-sdk.bst:components/gettext.bst
 - freedesktop-sdk.bst:components/libxslt.bst
-- freedesktop-sdk.bst:components/docbook-xsl.bst
 - freedesktop-sdk.bst:components/lvm2.bst
+- freedesktop-sdk.bst:components/pkg-config.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

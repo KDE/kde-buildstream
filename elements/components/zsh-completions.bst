@@ -6,10 +6,10 @@ kind: manual
 description: Additional completion definitions for zsh
 
 depends:
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- components/zsh.bst
-- freedesktop-sdk.bst:bootstrap/stripper.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+- freedesktop-sdk.bst:bootstrap/stripper.bst
+- components/zsh.bst
 
 config:
   install-commands:

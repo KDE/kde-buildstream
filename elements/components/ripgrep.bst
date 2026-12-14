@@ -7,10 +7,10 @@ kind: cargo
 description: A search tool that combines the usability of ag with the raw speed of grep
 
 build-depends:
-- freedesktop-sdk.bst:bootstrap/stripper.bst
-- freedesktop-sdk.bst:components/rust.bst
-- freedesktop-sdk.bst:components/gcc.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:bootstrap/stripper.bst
+- freedesktop-sdk.bst:components/gcc.bst
+- freedesktop-sdk.bst:components/rust.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

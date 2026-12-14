@@ -3,11 +3,14 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: pyproject
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-python-setuptools.bst
+
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/python3.bst
+
 sources:
 - kind: git_repo
   url: github:dvarrazzo/py-setproctitle

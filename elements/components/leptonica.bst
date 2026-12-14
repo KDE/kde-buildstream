@@ -6,6 +6,9 @@ kind: autotools
 
 description: Leptonica is a pedagogically-oriented open source library containing software that is broadly useful for image processing and image analysis applications
 
+build-depends:
+- freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
+
 depends:
 - freedesktop-sdk.bst:components/giflib.bst
 - freedesktop-sdk.bst:components/libpng.bst
@@ -13,9 +16,6 @@ depends:
 - freedesktop-sdk.bst:components/libwebp.bst
 - freedesktop-sdk.bst:components/openjpeg.bst
 - freedesktop-sdk.bst:components/zlib.bst
-
-build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 
 sources:
 - kind: git_repo

@@ -1,16 +1,16 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: Library implementation of the Media Transfer Protocol
-
 kind: autotools
+
+description: Library implementation of the Media Transfer Protocol
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 
 depends:
-- freedesktop-sdk.bst:components/libusb.bst
 - freedesktop-sdk.bst:components/libgcrypt.bst
+- freedesktop-sdk.bst:components/libusb.bst
 
 variables:
   conf-local: --with-udev=%{prefix}/lib/udev

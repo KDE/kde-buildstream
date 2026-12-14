@@ -3,6 +3,12 @@
 
 kind: cmake
 
+build-depends:
+- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+
+depends:
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+
 sources:
 - kind: git_repo
   url: github:google/googletest.git
@@ -10,8 +16,3 @@ sources:
   exclude:
   - '*pre*'
   ref: v1.18.0-0-g063de7e9578f82b369302001269680b4b1553359
-
-build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-depends:
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

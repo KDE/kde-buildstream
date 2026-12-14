@@ -3,16 +3,10 @@
 
 kind: make
 
-sources:
-- kind: git_repo
-  url: sipsolutions:iw.git
-  track: 'v*'
-  ref: v6.17-0-ga52bda09d7d314f4d4ed333a0c5da51bfbaeafaf
-
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
-- freedesktop-sdk.bst:components/pkg-config.bst
 - freedesktop-sdk.bst:components/gzip.bst
+- freedesktop-sdk.bst:components/pkg-config.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
@@ -22,3 +16,9 @@ variables:
   make-args: >-
     PREFIX="%{prefix}"
     SBINDIR="%{sbindir}"
+
+sources:
+- kind: git_repo
+  url: sipsolutions:iw.git
+  track: 'v*'
+  ref: v6.17-0-ga52bda09d7d314f4d4ed333a0c5da51bfbaeafaf

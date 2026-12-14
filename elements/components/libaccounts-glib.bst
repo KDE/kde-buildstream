@@ -10,8 +10,8 @@ build-depends:
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/glib.bst
-- freedesktop-sdk.bst:components/gtk-doc.bst
 - freedesktop-sdk.bst:components/gobject-introspection.bst
+- freedesktop-sdk.bst:components/gtk-doc.bst
 - freedesktop-sdk.bst:components/libxml2.bst
 - freedesktop-sdk.bst:components/pygobject.bst
 - freedesktop-sdk.bst:components/vala.bst

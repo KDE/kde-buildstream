@@ -5,9 +5,9 @@
 kind: cmake
 
 build-depends:
-- components/abimap.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:components/python3.bst
+- components/abimap.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

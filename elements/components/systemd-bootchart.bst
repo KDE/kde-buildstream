@@ -9,9 +9,9 @@ description: Boot performance graphing tool
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 - freedesktop-sdk.bst:components/docbook-xsl.bst
+- freedesktop-sdk-extra.bst:components/intltool.bst
 - freedesktop-sdk.bst:components/libxslt.bst
 - freedesktop-sdk.bst:components/systemd.bst
-- freedesktop-sdk-extra.bst:components/intltool.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

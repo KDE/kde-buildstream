@@ -12,11 +12,11 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/sqlite.bst
 
-variables:
-  cmake-local: -DBUILD_TESTING=OFF
-
 environment:
   CARGO_NET_OFFLINE: 'true'
+
+variables:
+  cmake-local: -DBUILD_TESTING=OFF
 
 sources:
 - kind: git_repo

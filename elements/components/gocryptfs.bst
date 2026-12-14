@@ -6,15 +6,15 @@ kind: manual
 description: Encrypted overlay filesystem written in Go.
 
 build-depends:
+- freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
 - freedesktop-sdk.bst:components/git.bst
 - freedesktop-sdk.bst:components/go.bst
 - freedesktop-sdk.bst:components/pkg-config.bst
-- freedesktop-sdk.bst:public-stacks/buildsystem-make.bst
 
 depends:
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/fuse3.bst
 - freedesktop-sdk.bst:components/openssl.bst
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
 config:
   # The standard make command will pull pandoc as a dependency which needs all of haskell. Just build the program.

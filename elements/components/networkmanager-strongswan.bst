@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 # Inspired by ArchLinux's PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/networkmanager-strongswan/-/raw/main/PKGBUILD?ref_type=heads
-description: Strongswan NetworkManager plugin
-
 kind: autotools
+
+description: Strongswan NetworkManager plugin
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

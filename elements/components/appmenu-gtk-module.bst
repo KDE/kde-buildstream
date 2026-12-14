@@ -13,10 +13,10 @@ build-depends:
 - freedesktop-sdk.bst:components/wayland-protocols.bst
 
 depends:
-- components/appmenu-glib-translator.bst
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/gtk3.bst
 - freedesktop-sdk.bst:components/wayland.bst
+- components/appmenu-glib-translator.bst
 
 variables:
   command-subdir: subprojects/appmenu-gtk-module

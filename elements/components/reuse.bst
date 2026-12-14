@@ -11,11 +11,11 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/python3-attrs.bst
 - freedesktop-sdk.bst:components/python3-click.bst
 - freedesktop-sdk.bst:components/python3-jinja2.bst
 - freedesktop-sdk.bst:components/python3-tomlkit.bst
+- freedesktop-sdk.bst:components/python3.bst
 - components/python3-debian.bst
 - components/python3-license-expression.bst
 - components/python3-magic.bst

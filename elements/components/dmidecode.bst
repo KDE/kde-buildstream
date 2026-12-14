@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: Desktop Management Interface table related utilities
-
 kind: make
+
+description: Desktop Management Interface table related utilities
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-make.bst

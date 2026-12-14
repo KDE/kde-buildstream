@@ -9,8 +9,8 @@ build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-python-setuptools.bst
 
 depends:
-- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+- freedesktop-sdk.bst:components/python3.bst
 
 runtime-depends:
 - components/python-pyasyncore.bst

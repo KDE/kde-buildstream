@@ -12,8 +12,8 @@ build-depends:
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/glib.bst
-- freedesktop-sdk.bst:components/libgudev.bst
 - freedesktop-sdk.bst:components/libdrm.bst
+- freedesktop-sdk.bst:components/libgudev.bst
 - freedesktop-sdk.bst:components/systemd.bst
 - freedesktop-sdk.bst:extensions/mesa/libdrm.bst
 

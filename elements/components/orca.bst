@@ -14,8 +14,8 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/at-spi2-core.bst
 - freedesktop-sdk.bst:components/gtk3.bst
-- freedesktop-sdk.bst:components/pygobject.bst
 - freedesktop-sdk.bst:components/itstool.bst
+- freedesktop-sdk.bst:components/pygobject.bst
 - freedesktop-sdk.bst:components/python3-psutil.bst
 - freedesktop-sdk-extra.bst:components/speech-dispatcher.bst
 - components/python-dasbus.bst

@@ -9,16 +9,16 @@ description: Collection of tools for Opus audio codec
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
 - freedesktop-sdk.bst:components/libogg.bst
-- freedesktop-sdk.bst:components/opus.bst
 - freedesktop-sdk.bst:components/opusfile.bst
+- freedesktop-sdk.bst:components/opus.bst
 - components/libopusenc.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/libflac.bst
 - freedesktop-sdk.bst:components/libogg.bst
-- freedesktop-sdk.bst:components/opus.bst
 - freedesktop-sdk.bst:components/opusfile.bst
+- freedesktop-sdk.bst:components/opus.bst
 - components/libopusenc.bst
 
 sources:

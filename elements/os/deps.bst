@@ -4,9 +4,9 @@
 kind: stack
 
 depends:
-- os/deps-core.bst
-- os/deps-middleware.bst
-- os/deps-kde.bst
+- components/dbus-broker.bst
 - os/deps-apps.bst
 - os/deps-cli.bst
-- components/dbus-broker.bst
+- os/deps-core.bst
+- os/deps-kde.bst
+- os/deps-middleware.bst

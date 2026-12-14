@@ -9,8 +9,8 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/pcsc-lite.bst
 - freedesktop-sdk.bst:components/libusb.bst
+- freedesktop-sdk.bst:components/pcsc-lite.bst
 
 sources:
 - kind: anitya

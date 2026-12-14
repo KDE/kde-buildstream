@@ -9,10 +9,10 @@ description: Linux kernel trace file system library
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-meson.bst
 - freedesktop-sdk.bst:bootstrap/gawk.bst
-- freedesktop-sdk.bst:components/flex.bst
-- freedesktop-sdk.bst:components/bison.bst
-- freedesktop-sdk.bst:components/sed.bst
 - freedesktop-sdk.bst:components/asciidoc.bst
+- freedesktop-sdk.bst:components/bison.bst
+- freedesktop-sdk.bst:components/flex.bst
+- freedesktop-sdk.bst:components/sed.bst
 - freedesktop-sdk.bst:components/xmlto.bst
 
 depends:

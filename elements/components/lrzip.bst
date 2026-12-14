@@ -11,8 +11,8 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/lzo.bst
 - freedesktop-sdk.bst:components/lz4.bst
+- freedesktop-sdk.bst:components/lzo.bst
 
 environment:
   CFLAGS: '-fomit-frame-pointer'

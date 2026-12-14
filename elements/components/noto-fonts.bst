@@ -4,8 +4,8 @@
 kind: manual
 
 build-depends:
-- freedesktop-sdk.bst:components/findutils.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:components/findutils.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

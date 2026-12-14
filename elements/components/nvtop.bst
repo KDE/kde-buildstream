@@ -8,14 +8,14 @@ description: GPUs process monitoring for AMD, Intel and NVIDIA
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- freedesktop-sdk.bst:extensions/mesa/libdrm.bst
 - freedesktop-sdk.bst:components/systemd.bst
+- freedesktop-sdk.bst:extensions/mesa/libdrm.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:bootstrap/ncurses.bst
-- freedesktop-sdk.bst:components/systemd-libs.bst
 - freedesktop-sdk.bst:components/libdrm.bst
+- freedesktop-sdk.bst:components/systemd-libs.bst
 
 environment:
   PKG_CONFIG_PATH: '/usr/lib/%{gcc_triplet}/GL/default/lib/pkgconfig:'

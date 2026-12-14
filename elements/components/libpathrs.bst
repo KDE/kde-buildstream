@@ -1,13 +1,13 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: C-friendly API to make path resolution safer on Linux
-
 kind: manual
 
+description: C-friendly API to make path resolution safer on Linux
+
 build-depends:
-- freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst
+- freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
 - freedesktop-sdk.bst:bootstrap/stripper.bst
 - freedesktop-sdk.bst:components/binutils.bst
 - freedesktop-sdk.bst:components/pkg-config.bst

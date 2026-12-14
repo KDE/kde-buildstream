@@ -8,12 +8,6 @@ kind: cmake
 
 description: yaml-cpp C++ YAML parser and emitter library
 
-sources:
-- kind: git_repo
-  url: github:jbeder/yaml-cpp.git
-  ref: yaml-cpp-0.9.0-86-geccc4b1075e26f92df7d43cb585988867e65fbb5
-  track: master
-
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 
@@ -26,3 +20,9 @@ variables:
     -DYAML_CPP_BUILD_TOOLS=OFF
     -DYAML_BUILD_SHARED_LIBS=OFF
     -DCMAKE_BUILD_TYPE=Release
+
+sources:
+- kind: git_repo
+  url: github:jbeder/yaml-cpp.git
+  ref: yaml-cpp-0.9.0-86-geccc4b1075e26f92df7d43cb585988867e65fbb5
+  track: master

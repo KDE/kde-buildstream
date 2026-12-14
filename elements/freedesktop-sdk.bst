@@ -3,6 +3,22 @@
 
 kind: junction
 
+config:
+  overrides:
+    components/_private/systemd-base.bst: components/systemd-base.bst
+    components/at-spi2-core.bst: components/at-spi2-core.bst
+    downstream/qtbase.bst: qt/qtbase.bst
+
+  options:
+    target_arch: '%{arch}'
+    (?):
+    - arch in ('x86_64', 'i686'):
+        bootstrap_build_arch: 'x86_64'
+    - arch in ('aarch64', 'arm'):
+        bootstrap_build_arch: 'aarch64'
+    - arch == "riscv64":
+        bootstrap_build_arch: "x86_64"
+
 sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
@@ -31,19 +47,3 @@ sources:
   overlay: files/element-overlays/appstream.yml
   dependency-slots:
   - elements/downstream/qtbase.bst
-
-config:
-  overrides:
-    components/_private/systemd-base.bst: components/systemd-base.bst
-    components/at-spi2-core.bst: components/at-spi2-core.bst
-    downstream/qtbase.bst: qt/qtbase.bst
-
-  options:
-    target_arch: '%{arch}'
-    (?):
-    - arch in ('x86_64', 'i686'):
-        bootstrap_build_arch: 'x86_64'
-    - arch in ('aarch64', 'arm'):
-        bootstrap_build_arch: 'aarch64'
-    - arch == "riscv64":
-        bootstrap_build_arch: "x86_64"

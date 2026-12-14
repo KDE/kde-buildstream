@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: junction
+
 sources:
 - kind: git_repo
   url: github:apache/buildstream-plugins.git

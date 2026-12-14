@@ -7,9 +7,9 @@ kind: manual
 description: A program maintenance utility using a C-like grammar
 
 build-depends:
-- freedesktop-sdk.bst:sdk.bst
 - freedesktop-sdk.bst:components/git.bst
 - freedesktop-sdk.bst:components/libunwind.bst
+- freedesktop-sdk.bst:sdk.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

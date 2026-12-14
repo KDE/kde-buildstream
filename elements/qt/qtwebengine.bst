@@ -3,16 +3,18 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 kind: cmake
+
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- freedesktop-sdk-extra.bst:components/nodejs.bst
 - freedesktop-sdk.bst:sdk.bst
 - components/python-html5lib.bst
-- freedesktop-sdk-extra.bst:components/nodejs.bst
 
 depends:
-- components/re2.bst
 - freedesktop-sdk.bst:components/alsa-lib.bst
+- freedesktop-sdk.bst:components/bison.bst
 - freedesktop-sdk.bst:components/ffmpeg.bst
+- freedesktop-sdk.bst:components/flex.bst
 - freedesktop-sdk.bst:components/fontconfig.bst
 - freedesktop-sdk.bst:components/freetype.bst
 - freedesktop-sdk.bst:components/glib.bst
@@ -36,6 +38,8 @@ depends:
 - freedesktop-sdk.bst:components/openjpeg.bst
 - freedesktop-sdk.bst:components/opus.bst
 - freedesktop-sdk.bst:components/pciutils.bst
+- freedesktop-sdk.bst:components/perl.bst
+- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/systemd-libs.bst
 - freedesktop-sdk.bst:components/xorg-lib-x11.bst
 - freedesktop-sdk.bst:components/xorg-lib-xcb.bst
@@ -48,15 +52,17 @@ depends:
 - freedesktop-sdk.bst:components/xorg-lib-xshmfence.bst
 - freedesktop-sdk.bst:components/xorg-lib-xtst.bst
 - freedesktop-sdk.bst:components/xorg-proto-xorgproto.bst
-- freedesktop-sdk.bst:components/bison.bst
-- freedesktop-sdk.bst:components/flex.bst
-- freedesktop-sdk.bst:components/perl.bst
-- freedesktop-sdk.bst:components/python3.bst
+- components/re2.bst
 - qt/qtbase.bst
 - qt/qtdeclarative.bst
 - qt/qtpositioning.bst
 - qt/qttools.bst
 - qt/qtwebchannel.bst
+
+variables:
+  cmake-local: '-DQT_FEATURE_webengine_rust_build=OFF -DQT_FEATURE_webengine_system_icu=ON -DQT_FEATURE_webengine_proprietary_codecs=ON -DQT_FEATURE_webengine_kerberos=ON -DQT_FEATURE_webengine_webrtc_pipewire=ON
+
+    # -DQT_FEATURE_webengine_system_re2=ON # -DQT_FEATURE_webengine_system_ffmpeg=ON # -DQT_FEATURE_webengine_system_openh264=ON'
 public:
   bst:
     split-rules:
@@ -64,10 +70,7 @@ public:
         (>):
         - '%{prefix}/bin'
         - '%{prefix}/bin/**'
-variables:
-  cmake-local: '-DQT_FEATURE_webengine_rust_build=OFF -DQT_FEATURE_webengine_system_icu=ON -DQT_FEATURE_webengine_proprietary_codecs=ON -DQT_FEATURE_webengine_kerberos=ON -DQT_FEATURE_webengine_webrtc_pipewire=ON
 
-    # -DQT_FEATURE_webengine_system_re2=ON # -DQT_FEATURE_webengine_system_ffmpeg=ON # -DQT_FEATURE_webengine_system_openh264=ON'
 sources:
 - kind: anitya
   project-id: 239861

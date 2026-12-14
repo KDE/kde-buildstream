@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 # Inspired by ArchLinux's PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/networkmanager-l2tp/-/raw/main/PKGBUILD?ref_type=heads
-description: NetworkManager VPN plugin for L2TP
-
 kind: autotools
+
+description: NetworkManager VPN plugin for L2TP
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

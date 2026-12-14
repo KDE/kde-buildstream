@@ -11,12 +11,6 @@ build-depends:
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
-sources:
-- kind: git_repo
-  url: github:snowballstem/snowball.git
-  track: v*
-
-  ref: v3.2.1-0-gdfa0d1823b8dfed6ae4f16cdd04b523f281d245b
 config:
   build-commands:
   - make
@@ -25,3 +19,10 @@ config:
   - install -Dm644 include/libstemmer.h -t "%{install-root}%{includedir}"
   - install -Dm644 libstemmer.a -t "%{install-root}%{libdir}"
   - install -Dm644 COPYING -t "%{install-root}%{datadir}/licenses/snowball"
+
+sources:
+- kind: git_repo
+  url: github:snowballstem/snowball.git
+  track: v*
+
+  ref: v3.2.1-0-gdfa0d1823b8dfed6ae4f16cdd04b523f281d245b

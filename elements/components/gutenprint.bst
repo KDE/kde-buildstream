@@ -13,10 +13,10 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+- freedesktop-sdk.bst:bootstrap/readline.bst
 - freedesktop-sdk.bst:components/cups.bst
 - freedesktop-sdk.bst:components/glib.bst
 - freedesktop-sdk.bst:components/zlib.bst
-- freedesktop-sdk.bst:bootstrap/readline.bst
 
 variables:
   conf-local: >-

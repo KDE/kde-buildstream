@@ -7,11 +7,17 @@ kind: manual
 description: Udev rules for Logitech receivers
 
 depends:
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
 variables:
   strip-binaries: ''
+
+config:
+  install-commands:
+  - |
+    install -Dm644 rules.d-uinput/42-logitech-unify-permissions.rules \
+      "%{install-root}%{prefix}/lib/udev/rules.d/42-logitech-unify-permissions.rules"
 
 sources:
 - kind: git_repo
@@ -23,9 +29,3 @@ sources:
   - '*rc*'
   - '*beta*'
   - '*alpha*'
-
-config:
-  install-commands:
-  - |
-    install -Dm644 rules.d-uinput/42-logitech-unify-permissions.rules \
-      "%{install-root}%{prefix}/lib/udev/rules.d/42-logitech-unify-permissions.rules"

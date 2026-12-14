@@ -11,8 +11,8 @@ runtime-depends:
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
 - freedesktop-sdk.bst:components/cpio.bst
 - freedesktop-sdk.bst:components/kmod.bst
-- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/python3-pefile.bst
+- freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/systemd.bst
 - freedesktop-sdk.bst:components/util-linux.bst
 - freedesktop-sdk.bst:components/zstd.bst

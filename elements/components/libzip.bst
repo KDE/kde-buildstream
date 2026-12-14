@@ -1,17 +1,17 @@
 # SPDX-FileCopyrightText: 2026 Aleix Pol Gonzalez <aleixpol@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-description: C library for reading, creating, and modifying zip archives
-
 kind: cmake
+
+description: C library for reading, creating, and modifying zip archives
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
-- freedesktop-sdk.bst:components/openssl.bst
 - freedesktop-sdk.bst:components/bzip2.bst
+- freedesktop-sdk.bst:components/openssl.bst
 - freedesktop-sdk.bst:components/xz.bst
 - freedesktop-sdk.bst:components/zlib.bst
 - freedesktop-sdk.bst:components/zstd.bst

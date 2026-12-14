@@ -4,14 +4,14 @@
 kind: script
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - filename: os/deps.bst
   config:
     location: /sysroot
 
 config:
-  root-read-only: true
+  root-read-only: True
   commands:
   - |
     for directory in bin sbin lib; do

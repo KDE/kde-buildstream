@@ -10,6 +10,7 @@ build-depends:
 
 depends:
 # - components/i2c-tools.bst
+- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:bootstrap/acl.bst
 - freedesktop-sdk.bst:bootstrap/glibc.bst
 - freedesktop-sdk.bst:components/dbus.bst
@@ -22,7 +23,6 @@ depends:
 - freedesktop-sdk.bst:components/xorg-lib-x11.bst
 - freedesktop-sdk.bst:components/xorg-lib-xext.bst
 - freedesktop-sdk.bst:components/xorg-lib-xrandr.bst
-- freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
 sources:
 - kind: git_repo

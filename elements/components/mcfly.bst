@@ -7,10 +7,10 @@ kind: cargo
 description: Fly through your shell history
 
 build-depends:
-- freedesktop-sdk.bst:bootstrap/stripper.bst
-- freedesktop-sdk.bst:components/rust.bst
-- freedesktop-sdk.bst:components/gcc.bst
 - freedesktop-sdk.bst:public-stacks/runtime-gnu.bst
+- freedesktop-sdk.bst:bootstrap/stripper.bst
+- freedesktop-sdk.bst:components/gcc.bst
+- freedesktop-sdk.bst:components/rust.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
