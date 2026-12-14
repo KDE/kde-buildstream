@@ -2,13 +2,14 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 # Inspired by ArchLinux's PKGBUILD: https://gitlab.archlinux.org/archlinux/packaging/packages/pam-u2f/-/raw/main/PKGBUILD?ref_type=heads
-kind: cmake
+kind: cmake-cache
 
 description: Universal 2nd Factor (U2F) PAM authentication module from Yubico
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 - freedesktop-sdk.bst:components/asciidoc.bst
+- freedesktop-sdk.bst:components/ccache.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

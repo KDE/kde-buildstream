@@ -2,10 +2,11 @@
 #
 # SPDX-License-Identifier: BSD-2-Clause
 
-kind: cmake
+kind: cmake-cache
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- freedesktop-sdk.bst:components/ccache.bst
 - freedesktop-sdk.bst:sdk.bst
 - qt/qtwebsockets.bst
 

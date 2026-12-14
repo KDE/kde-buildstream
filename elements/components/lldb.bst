@@ -4,7 +4,7 @@
 
 # Inspired by ArchLinux's PKGBUILD:
 
-kind: cmake
+kind: cmake-cache
 
 # NOTE: Remember to bring the patches from freedesktop-sdk when necessary
 (@):
@@ -12,6 +12,7 @@ kind: cmake
 
 build-depends:
 - freedesktop-sdk.bst:components/_private/buildsystem-cmake.bst
+- freedesktop-sdk.bst:components/ccache.bst
 - freedesktop-sdk.bst:components/swig.bst
 
 depends:

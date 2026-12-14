@@ -4,12 +4,13 @@
 
 # needed by calamares which is built in build.sh
 
-kind: cmake
+kind: cmake-cache
 
 description: yaml-cpp C++ YAML parser and emitter library
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- freedesktop-sdk.bst:components/ccache.bst
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

@@ -2,12 +2,13 @@
 #
 # SPDX-License-Identifier: BSD-2-Clause
 
-kind: cmake
+kind: cmake-cache
 
 description: GPUs process monitoring for AMD, Intel and NVIDIA
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- freedesktop-sdk.bst:components/ccache.bst
 - freedesktop-sdk.bst:components/systemd.bst
 - freedesktop-sdk.bst:extensions/mesa/libdrm.bst
 
