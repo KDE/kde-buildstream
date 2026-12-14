@@ -7,7 +7,7 @@ sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
   track: release/26.08
-  ref: freedesktop-sdk-26.08.6-21-gc6a50e42abb3b6dcd71768856a5af25abd733bd0
+  ref: freedesktop-sdk-26.08.6-116-g0dfe9dceb85ee31219210622498944a389d32589
 - kind: local
   path: files/linux/kde-linux.config
   directory: files/linux

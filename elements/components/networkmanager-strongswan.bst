@@ -18,5 +18,5 @@ sources:
   project-id: 4899
   url: 'strongswan:strongswan-{version}.tar.bz2'
   ref:
-    version: 6.1.0
-    sha256sum: fe6c97481298767213cfc2e9a1da29fdd8018d481ff4cb9cf0283099654f20d4
+    version: 6.2.0
+    sha256sum: d67e527b9d5c4293e5f018e58736e2617f51a2c1761665ca1b6ff34cf3a0421c

@@ -7,7 +7,7 @@ sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk-extra.git
   track: main
-  ref: freedesktop-sdk-extra-26.08.6-23-g0ffa60a755bf094c8729082a1bc998f6d4149ebc
+  ref: freedesktop-sdk-extra-26.08.6-81-gb195cb0abc76a83efebc0d0d01d7111e81ec5a3f
 
 config:
   options:

@@ -35,7 +35,7 @@ sources:
   exclude:
   - vendor/adb/rustfmt.toml
   ref:
-    version: 37.0.0p1
-    sha256sum: 2c6de1abe16b211c7d9f59276217e14fd9e0e18b20e331d3c84358f5dffd576e
+    version: 37.0.1
+    sha256sum: bf9647dd9cdfebf9540765c075c002b4a562bae911d226ef47be4db38a37cc03
 - kind: patch
   path: elements/components/patch/android-tools-37.0.0-protobuf-36.patch

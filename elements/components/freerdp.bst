@@ -11,7 +11,7 @@ sources:
   exclude:
   - '*rc*'
   - '*beta*'
-  ref: 3.34.1-0-gfe1886e0d4a32b2570d7546c27cf47fb2b58973a
+  ref: 3.34.2-0-gf7bb5b712d625c4213db35ec2b3d2688cf971ff7
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
