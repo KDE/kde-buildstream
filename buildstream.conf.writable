@@ -11,43 +11,43 @@ projects:
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
-        - url: https://freedesktop.buildstream.cache.kde-linux.haraldsitter.eu
+        - url: https://freedesktop.bst-cache.kde.org
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
-        - url: https://freedesktop.buildstream.cache.kde-linux.haraldsitter.eu
+        - url: https://freedesktop.bst-cache.kde.org
   freedesktop-sdk-extra:
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
-        - url: https://freedesktop.buildstream.cache.kde-linux.haraldsitter.eu
+        - url: https://freedesktop.bst-cache.kde.org
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
-        - url: https://freedesktop.buildstream.cache.kde-linux.haraldsitter.eu
+        - url: https://freedesktop.bst-cache.kde.org
   gnome:
     # - Augment gnome with our own caches as well so that we can catch objects that have fallen out of the remote cache or aren't there yet.
     # - As a fallback try to use our proxy cache for gnome
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
@@ -55,7 +55,7 @@ projects:
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
@@ -64,14 +64,14 @@ projects:
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
@@ -79,14 +79,14 @@ projects:
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
@@ -94,14 +94,14 @@ projects:
     artifacts:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
     source-caches:
       override-project-caches: true
       servers:
-        - url: https://buildstream.cache.kde-linux.haraldsitter.eu:11002
+        - url: https://kde-linux.bst-cache.kde.org
           push: true
           auth:
             access-token: /tmp/bst-cache-token
