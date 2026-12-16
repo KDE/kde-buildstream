@@ -15,8 +15,8 @@ sources:
   project-id: 14449
   url: 'virtualbox:virtualbox/{version}/VirtualBox-{version}.tar.bz2'
   ref:
-    version: 7.2.22
-    sha256sum: 440a2b3eeb46e7e992961b70ef24f43e95b3c99fa2ab30aac20b963ef9e91ad7
+    version: 7.2.24
+    sha256sum: 5edaf2571f419052470d2884ec38896867300b6314b2acf752591854c07c82d8
 - kind: remote
   url: archlinux:archlinux/packaging/packages/virtualbox/-/raw/main/virtualbox-host-dkms.conf?ref_type=heads
   ref: f753501352054576c510aa81e83f4935079ea620e601057784b02b4d4d1eeb04

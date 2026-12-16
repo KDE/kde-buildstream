@@ -24,5 +24,5 @@ variables:
 sources:
 - kind: git_repo
   url: github:jbeder/yaml-cpp.git
-  ref: yaml-cpp-0.9.0-86-geccc4b1075e26f92df7d43cb585988867e65fbb5
+  ref: yaml-cpp-0.9.0-88-gfce6a3c2ead8ac4146e7f6345f8e34b63f989311
   track: master

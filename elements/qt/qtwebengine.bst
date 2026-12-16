@@ -82,5 +82,5 @@ sources:
   project-id: 239861
   url: qt:qtwebengine/{major}.{minor}/{version}/src/qtwebengine-everywhere-src-{version}.tar.xz
   ref:
-    version: 6.140.0
-    sha256sum: 82352854a1d01dfe6abeefaf023554e4722c1d7df48ba3ce0078f6c0a9c7e1a3
+    version: 6.140.1
+    sha256sum: 41178e50c07c5c2d33e6852b7eca50a45124a492872fc0cad6ad056cb4e6f9d3

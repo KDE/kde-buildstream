@@ -38,5 +38,5 @@ sources:
 - kind: git_repo
   url: github:kmscon/kmscon.git
   track: v*
-  ref: 690243bc900a5c27d2ac2562514b868fc37ba155
+  ref: 63193101afb46979f2eeb48e9c4949ed80e53b79
   ref-format: sha1
