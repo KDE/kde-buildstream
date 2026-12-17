@@ -33,8 +33,6 @@ components/libvips.bst:
 - openslide
 - pdfium
 - quantizr
-components/libzip.bst:
-- MbedTLS
 components/lldb.bst:
 - LibEdit
 components/orca.bst:

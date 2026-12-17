@@ -13,6 +13,16 @@ build-depends:
 - freedesktop-sdk.bst:bootstrap/diffutils.bst
 - freedesktop-sdk.bst:components/audit.bst
 - freedesktop-sdk.bst:components/git.bst
+- freedesktop-sdk.bst:components/bash-completion.bst
+- freedesktop-sdk.bst:components/bzip2.bst
+- freedesktop-sdk-extra.bst:components/jekyll.bst
+- freedesktop-sdk.bst:components/mkosi.bst
+- freedesktop-sdk.bst:components/polkit-gobject.bst
+- freedesktop-sdk-extra.bst:components/python3-pytest.bst
+- freedesktop-sdk-extra.bst:components/qemu.bst
+- freedesktop-sdk.bst:components/rpm.bst
+- freedesktop-sdk.bst:components/rsync.bst
+- freedesktop-sdk.bst:components/spatch.bst
 - freedesktop-sdk.bst:components/gperf.bst
 - freedesktop-sdk.bst:components/m4.bst
 - freedesktop-sdk.bst:components/libapparmor.bst

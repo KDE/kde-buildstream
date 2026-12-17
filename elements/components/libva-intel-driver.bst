@@ -13,6 +13,7 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 - freedesktop-sdk.bst:components/libva.bst
 - freedesktop-sdk.bst:extensions/mesa/libdrm.bst
+- freedesktop-sdk.bst:components/intel-gen4asm.bst
 
 environment:
   PKG_CONFIG_PATH: '/usr/lib/%{gcc_triplet}/GL/default/lib/pkgconfig:'
