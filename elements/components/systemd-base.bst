@@ -13,6 +13,9 @@ build-depends:
 - freedesktop-sdk.bst:bootstrap/diffutils.bst
 - freedesktop-sdk.bst:components/audit.bst
 - freedesktop-sdk.bst:components/git.bst
+- freedesktop-sdk.bst:components/bash-completion.bst
+- freedesktop-sdk.bst:components/bzip2.bst
+- freedesktop-sdk.bst:components/rsync.bst
 - freedesktop-sdk.bst:components/gperf.bst
 - freedesktop-sdk.bst:components/m4.bst
 - freedesktop-sdk.bst:components/libapparmor.bst

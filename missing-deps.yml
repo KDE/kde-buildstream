@@ -21,6 +21,8 @@ components/libnma.bst:
 - gcr-base-3
 components/libssh.bst:
 - NaCl
+components/libva-intel-driver.bst:
+- intel-gen4asm # The release builds with the checked-in shader binaries.
 components/libvips.bst:
 - cfitsio
 - imagemagick
@@ -33,8 +35,6 @@ components/libvips.bst:
 - openslide
 - pdfium
 - quantizr
-components/libzip.bst:
-- MbedTLS
 components/lldb.bst:
 - LibEdit
 components/orca.bst:
@@ -42,6 +42,16 @@ components/orca.bst:
 - python3 (brlapi)
 - python3 (gi.repository.Wnck)
 - python3 (louis)
+components/systemd-base.bst:
+- bzip2 # Meson falls back to bz2, and the build summary confirms bzip2 is enabled.
+- jekyll # Upstream website generator.
+- mkosi # Upstream integration test images.
+- polkit-gobject-1 # Optional probe. The SDK's polkit itself depends on systemd.
+- python3 (pytest_flakes) # Python linting.
+- qemu-system-x86_64 qemu-kvm # Upstream VM tests.
+- rpm # Upstream RPM macro tests.
+- rpmspec # Upstream RPM macro tests.
+- spatch # Coccinelle source checks.
 qt/qtgraphs.bst:
 - Qt6CanvasPainter
 - Qt6CanvasPainterPrivate
