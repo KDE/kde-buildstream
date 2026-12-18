@@ -7,7 +7,7 @@ kind: cmake
 description: Android platform tools
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/abseil-cpp.bst
 - freedesktop-sdk.bst:components/brotli.bst
 - freedesktop-sdk.bst:components/libusb.bst

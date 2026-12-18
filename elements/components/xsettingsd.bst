@@ -6,7 +6,7 @@ kind: cmake
 description: Configure X11 applications via XSETTINGS specification
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/xorg-lib-xfixes.bst
 
 depends:

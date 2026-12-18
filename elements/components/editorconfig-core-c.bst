@@ -6,7 +6,7 @@ kind: cmake
 description: EditorConfig core code written in C (for use by plugins supporting EditorConfig parsing)
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/sed.bst
 
 depends:

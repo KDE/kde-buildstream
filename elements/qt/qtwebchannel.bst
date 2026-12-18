@@ -5,7 +5,7 @@
 kind: cmake
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:sdk.bst
 - qt/qtwebsockets.bst
 

@@ -7,7 +7,7 @@ kind: cmake
 description: GPUs process monitoring for AMD, Intel and NVIDIA
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/systemd.bst
 - freedesktop-sdk.bst:extensions/mesa/libdrm.bst
 
