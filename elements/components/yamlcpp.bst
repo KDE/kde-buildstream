@@ -9,7 +9,7 @@ kind: cmake
 description: yaml-cpp C++ YAML parser and emitter library
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 
 depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst

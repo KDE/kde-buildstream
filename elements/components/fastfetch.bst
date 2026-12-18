@@ -7,7 +7,7 @@ kind: cmake
 description: A feature-rich and performance oriented neofetch like system information tool
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/dbus.bst
 - freedesktop-sdk.bst:components/libdrm.bst
 - freedesktop-sdk.bst:components/libva.bst

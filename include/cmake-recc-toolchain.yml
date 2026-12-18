@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: BSD-2-Clause
+# SPDX-FileCopyrightText: 2026 KDE BuildStream contributors
+
+junction: freedesktop-sdk.bst
+filename:
+- public-stacks/buildsystem-cmake.bst
+- components/buildbox.bst
+config:
+  digest-environment: RECC_REMOTE_PLATFORM_BuildStreamToolchain

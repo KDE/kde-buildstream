@@ -11,7 +11,7 @@ kind: cmake
 - freedesktop-sdk.bst:elements/include/llvm.yml
 
 build-depends:
-- freedesktop-sdk.bst:components/_private/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/swig.bst
 
 depends:

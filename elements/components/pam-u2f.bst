@@ -7,7 +7,7 @@ kind: cmake
 description: Universal 2nd Factor (U2F) PAM authentication module from Yubico
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/asciidoc.bst
 
 depends:

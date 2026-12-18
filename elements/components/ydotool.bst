@@ -7,7 +7,7 @@ kind: cmake
 description: Generic command-line automation tool without X11 dependencies
 
 build-depends:
-- freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
+- (@): include/cmake-recc-toolchain.yml
 - freedesktop-sdk.bst:components/scdoc.bst
 - freedesktop-sdk.bst:components/systemd.bst
 
