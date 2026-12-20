@@ -15,6 +15,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
         - url: https://freedesktop.bst-cache.kde.org
     source-caches:
       override-project-caches: true
@@ -23,6 +24,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
         - url: https://freedesktop.bst-cache.kde.org
   freedesktop-sdk-extra:
     artifacts:
@@ -32,6 +34,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
         - url: https://freedesktop.bst-cache.kde.org
     source-caches:
       override-project-caches: true
@@ -40,6 +43,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
         - url: https://freedesktop.bst-cache.kde.org
   kde-buildstream:
     artifacts:
@@ -49,6 +53,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
     source-caches:
       override-project-caches: true
       servers:
@@ -56,6 +61,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
   kde-linux-packages:
     artifacts:
       override-project-caches: true
@@ -64,6 +70,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
     source-caches:
       override-project-caches: true
       servers:
@@ -71,6 +78,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
   kde-linux:
     artifacts:
       override-project-caches: true
@@ -79,6 +87,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
     source-caches:
       override-project-caches: true
       servers:
@@ -86,6 +95,7 @@ projects:
           push: true
           auth:
             access-token: /tmp/bst-cache-token
+        - url: https://flatpak.bst-cache.kde.org
 
 logging:
   # Be more verbose when things fail. In particular the kde-builder issue may be a ways back in the log.
