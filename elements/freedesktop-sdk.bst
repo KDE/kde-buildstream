@@ -34,7 +34,7 @@ sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
   track: release/26.08
-  ref: freedesktop-sdk-26.08.6-140-g423026c72c6c59b7408c9d0d59952ab534c6683a
+  ref: freedesktop-sdk-26.08.6-177-g4170d68ae2ccf36a6935f39a710f480dd85d1b95
 - kind: local
   path: files/freedesktop-sdk/elements/components/_private/dos2unix.bst
   directory: elements/components/_private

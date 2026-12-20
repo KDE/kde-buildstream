@@ -26,4 +26,4 @@ sources:
   track: 'v*'
   exclude:
   - '*beta*'
-  ref: v3.4.1-0-g1ae8a5749850cc6f77f34cfa60cbc29bdbbda786
+  ref: v3.5.0-0-g5f5189753b55bdcb922d61d0a2004f8598e3147e

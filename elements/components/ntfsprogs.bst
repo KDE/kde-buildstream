@@ -51,4 +51,4 @@ sources:
   exclude:
   - '*rc*'
   - '*beta*'
-  ref: 2026.11.30-0-g76c5f3de5103c50889c7ad1709bb423139489eba
+  ref: 2026.12.17-0-g54f904ce9ac2abcbc357bc67cebc9eb521f34279

@@ -176,7 +176,7 @@ sources:
   track: v*
   exclude:
   - '*rc*'
-  ref: v262.2-0-g63511d7283d7d0e2a2fc28075481afaf1a7be8f5
+  ref: v263-0-g43cffb16c8aa4da3a4511c8636e3ec925fab15c3
   version-guess-pattern: '(\d+)(?:\.(\d+))?'
 - kind: local
   path: files/systemd/90-sysupdate.preset

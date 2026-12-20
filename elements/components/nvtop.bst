@@ -30,4 +30,4 @@ sources:
 - kind: git_repo
   url: github:Syllo/nvtop.git
   track: '*'
-  ref: 3.4.0-0-gfbe10276768919657ea608e48b92569727d67c99
+  ref: 4.0.0-0-g8e93edf1d5218eb735c054f37198e173d15b7c48

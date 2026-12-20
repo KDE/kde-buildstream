@@ -77,6 +77,6 @@ sources:
   exclude:
   - '*pre*'
   - '*dev*'
-  ref: zsh-5.9.2.2-test-0-gf485d1e3de0fffe01e0f1eb4c16d8f0f62219b2a
+  ref: zsh-5.9.3-0-gb028730f2476139d657ff4e329ff5c9a6f9781f7
 - kind: local
   path: files/zsh/zprofile
