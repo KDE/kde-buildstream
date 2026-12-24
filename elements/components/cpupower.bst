@@ -33,8 +33,8 @@ sources:
   project-id: 358810
   url: 'kernel_cdn:pub/linux/kernel/v{major}.x/linux-{version}.tar.xz'
   ref:
-    version: 7.3
-    sha256sum: 87363c24f10e06321eb362765521094e94471f6bff8bce2d6b3e40f39f004953
+    version: 7.4
+    sha256sum: 59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6
 - kind: remote
   url: archlinux:archlinux/packaging/packages/linux-tools/-/raw/main/usbipd.service?ref_type=heads
   ref: 2e187734d8aec58a3046d79883510d779aa93fb3ab20bd3132c1a607ebe5498f

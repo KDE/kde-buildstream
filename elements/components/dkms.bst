@@ -21,5 +21,5 @@ config:
 sources:
 - kind: git_repo
   url: github:dkms-project/dkms.git
-  ref: v3.5.1-6-g02bb198fae56ffb846159bd7a019a0b9dbd4864e
+  ref: v3.5.2-0-g7630ccce13767a8bb666cd621b777a442aa3d549
   track: main

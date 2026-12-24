@@ -17,7 +17,7 @@ sources:
 - kind: git_repo
   url: github:inotify-tools/inotify-tools.git
   track: '*'
-  ref: 4.26.298-0-gfec7c9537b9865da3a4f72e6860ffc84cd13e6c4
+  ref: 4.26.310-0-g6f803a9380ddbb6d0440cd0056dd288dd6b66fd3
 - kind: cargo2
   cargo-lock: Cargo.lock
   ref:
