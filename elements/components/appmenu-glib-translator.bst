@@ -22,4 +22,4 @@ sources:
 - kind: git_repo
   url: gitlab:vala-panel-project/vala-panel-appmenu
   track: '*'
-  ref: 26.11.1-0-g427807ddd8a0c9594a7a4ffbe279d544911ce3bb
+  ref: 26.12-0-g34d3989de4ea9f24624d5f7634693f1d80da3ba1

@@ -17,5 +17,5 @@ sources:
   name: python-dotenv
   url: 'pypi:'
   ref:
-    sha256sum: f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0
-    suffix: 74/26/2fbeedb218a787a5eea551c7532cac4e009f83d689dd2faa0d0353473f86/python_dotenv-1.2.4.tar.gz
+    sha256sum: 1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245
+    suffix: 82/6c/4ad2b1fd498588b670e69dede1e18e9e12674789105b7bf0e373abbd06f2/python_dotenv-1.2.5.tar.gz
