@@ -6,6 +6,7 @@
 # - Bar  # why
 components/appmenu-gtk-module.bst:
 - gtk+-2.0
+- gtk4
 components/dbus-broker.bst:
 - libdbus-typenum
 components/freerdp.bst:
